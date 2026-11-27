@@ -1,70 +1,34 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:1DB954&height=180&section=header&text=Sara%20Bablal&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
-</p>
+# Hi, I'm Sara Bablal 👋
 
-<p align="center">
-  <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=0A66C2&center=true&vCenter=true&width=600&lines=I+Build+Python+Tools+That+Make+Energy+Systems+Smarter;Energy+Engineering+Student;Data-Driven+Problem+Solver" />
-  </a>
-</p>
+Energy engineering student at **Ibn Zohr University**, Ouarzazate, Morocco 
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/sara-bablal-b919a4426">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/badge/Location-Ouarzazate%2C%20Morocco-informational?style=flat" />
-</p>
+I'm interested in **fusion and plasma physics** and in using code to turn physics into simulations you can run, change, and see.
 
----
+## 🔭 What I'm working on
 
-### About Me
+- Learning **computational physics** step by step (NumPy, SciPy, Matplotlib)
 
-I bridge engineering physics and applied data science. Give me raw energy data — utility bills, weather feeds, battery telemetry — and I'll turn it into a pipeline, a model, or a decision.
+## 📄 Research
 
-My work sits at the intersection of three things: **physical systems** (how energy actually behaves), **numerical methods** (how to model that behavior precisely), and **code** (how to make it usable). I'm currently deepening my focus on energy engineering fundamentals while keeping data analytics as my core toolset.
+**Is Fusion Energy a Realistic Option for Morocco's Energy Mix by 2040?**
+An independent paper based on 25 sources, examining the physics, grid, water, and cost questions of a hypothetical 500 MW fusion plant in Morocco.
+👉 [Read it on Figshare](https://figshare.com/articles/preprint/Is_Fusion_Energy_a_Realistic_Option_for_Morocco_s_Energy_Mix_by_2040_/33978067)
 
----
+## 🛠️ Skills
 
-### 🛠️ Tech Stack
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=flat)
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat&logo=scipy&logoColor=white" />
-  <img src="https://img.shields.io/badge/SymPy-3B5526?style=flat" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
-</p>
+## 🌱 Interests
 
-| Domain | Tools |
-|---|---|
-| **Core Language** | Python |
-| **Data & Analytics** | Pandas, NumPy, Jupyter Notebook |
-| **Scientific Computing** | SciPy, SymPy (symbolic calculus & numerical discretization) |
-| **Workflow** | Git, GitHub, automated data pipelines |
+Fusion energy · Plasma physics · Computational physics 
 
----
+## 🌍 Languages
 
-### 📌 Featured Projects
+Arabic (native) · English (professional) · French (elementary) · Chinese (learning)
 
-**[Renewable-Energy-Portfolio](https://github.com/sarabablal/Renewable-Energy-Portfolio)**
-Python tools for energy decisions — solar ROI from utility bills, EV battery degradation modeling, and automated weather pipelines for Morocco's solar market.
-`python` `data-analysis` `solar-energy` `battery-management`
+## 📫 Connect
 
-**[engineering-physics-lab](https://github.com/sarabablal/engineering-physics-lab)**
-Symbolic-to-numerical physics engine for robotic arm kinematics — SymPy differentiation and NumPy finite differences to track trajectory, velocity error, and Coriolis effects.
-`python` `sympy` `numpy` `kinematics`
-
----
-
-### 📈 Currently Learning
-> _Structured Query Language (SQL)_ & _Numerical Python (NumPy)_
-
----
-
-<p align="center"><i>Open collaborations in energy engineering & data analytics.</i></p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1DB954,100:0A66C2&height=100&section=footer" />
-</p>
+- LinkedIn: [Link](https://www.linkedin.com/in/sara-bablal-b919a4426/)
