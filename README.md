@@ -14,3 +14,4 @@ Currently learning computational physics with NumPy, SciPy and Matplotlib.
 Python, NumPy, Matplotlib
 
 [LinkedIn](https://www.linkedin.com/in/sara-bablal-b919a4426/)
+[Reddit](https://www.reddit.com/u/sarab_082/s/w54hEXqH6q)
